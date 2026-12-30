@@ -1,0 +1,27 @@
+name: build
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Bootstrap Dear ImGui
+        shell: pwsh
+        run: ./tools_bootstrap_imgui.ps1
+
+      - name: Build dinput8.dll
+        shell: pwsh
+        run: ./build.ps1
+
+      - name: Upload dinput8.dll artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: ReflexDebugOverlay-Win32-Release
+          path: bin/Win32/Release/dinput8.dll
+          if-no-files-found: error
