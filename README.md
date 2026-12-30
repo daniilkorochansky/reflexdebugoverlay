@@ -25,6 +25,21 @@ For the first time since the game’s release in 2009, it restores access to int
 
 ## Console Commands
 <details>
+<summary><b>Core</b></summary>
+
+| Command / ConVar | Description |
+| :--- | :--- |
+| `devui <parameter> <value>` | Configures the developer's user interface (Parameters: screensize, alpha) |
+| `bind <key> “<command>”` | Command for binding console commands and variable toggles to keyboard keys or gamepad buttons |
+| `unbind <key>` | Unbinds a command from a key |
+| `reset <variable>` | Resets the value of the specified console variable |
+| `toggle <variable>` | Toggles the specified variable |
+| `set <variable> <value>` | Sets the value of a variable |
+| `get <variable>` | Displays the value of a variable |
+| `load <filename>` | ? |
+</details>
+
+<details>
 <summary><b>Graphics & UI</b></summary>
 
 | Command / ConVar | Description |
