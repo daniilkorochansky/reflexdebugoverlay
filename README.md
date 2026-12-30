@@ -11,3 +11,25 @@ A standalone game overlay for debugging and modifying **MX vs. ATV Reflex**, imp
 1. Download the latest `dinput8.dll` from the [Releases](https://github.com/daniilkorochansky/reflexdebugoverlay/releases) page.
 2. Copy `dinput8.dll` into your **MX vs. ATV Reflex** root directory (where `MXReflex.exe` is located).
 3. Launch the game.
+
+## Building from Source
+
+### Prerequisites
+* Windows with **Visual Studio 2026** (Desktop development with C++ workload)
+* Windows SDK
+
+### Build Steps
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/daniilkorochansky/reflexdebugoverlay.git
+   cd reflexdebugoverlay
+   ```
+2. Run the bootstrap script to fetch Dear ImGui dependencies:
+   ```powershell
+   .\tools_bootstrap_imgui.ps1
+   ```
+3. Compile the DLL:
+   ```powershell
+   .\build.ps1
+   ```
+   The compiled `dinput8.dll` will be generated in the output folder.
