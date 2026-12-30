@@ -4,7 +4,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 # Reflex Debug Overlay
-A standalone game overlay for debugging and modifying **MX vs. ATV Reflex**, implemented as the `dinput8.dll` proxy library, which installs without any additional configuration. For the first time since the game’s release in 2009, it restores access to internal developer tools, including Lua interface debug output, a developer console with 95 convars and commands, rendering of textured wireframe models, and a fully functional Freecam.
+A standalone game overlay for debugging and modifying **MX vs. ATV Reflex**, implemented as the `dinput8.dll` proxy library, which installs without any additional configuration. 
+For the first time since the game’s release in 2009, it restores access to internal developer tools, including Lua interface debug output, a developer console with 95 convars and commands, rendering of textured wireframe models, and a fully functional Freecam.
 
 ## Installation
 
