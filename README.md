@@ -23,6 +23,42 @@ For the first time since the game’s release in 2009, it restores access to int
 | `UO` | Down / Up (in Freecam) |
 | `Shift` / `Alt` | Speed up / Slow down camera movement |
 
+## Console Commands
+<details>
+<summary><b>Graphics & UI</b></summary>
+
+| Command / ConVar | Description |
+| :--- | :--- |
+| `set enableDOF 1` | Enables Depth of Field |
+| `set dofFarDistance 1000.0` | Sets the distance from the camera at which the far background reaches maximum depth-of-field blur |
+| `set dofNearDistance 0.0` | Sets the distance from the camera up to which near-field blur is applied |
+| `set msaa 1` | Sets the level of hardware-accelerated multisample anti-aliasing |
+| `set DisableParticle 1` | Disables particle system simulation and rendering |
+| `set renderenable 1` | Shows or hides the game UI |
+| `set MudWaterForcedOn 1` | Forces the application of dirt and water to the driver and vehicle models |
+</details>
+
+<details>
+<summary><b>Gameplay, Physics & AI</b></summary>
+
+| Command / ConVar | Description |
+| :--- | :--- |
+| `set RaceAIsEnabled 1` | Enables or disables artificial intelligence (bots) during the race |
+| `set UserResetEnabled 1` | Includes the option for the player to manually spawn a vehicle (automatically by default) onto the track by pressing a special respawn button |
+| `set CustomResetTime 1.0` | Sets a custom delay (in seconds) before forcing the vehicle to return. |
+| `set savegameenabled 0` | Disables saving the game |
+| `set NumLapsOverride 0` | Sets a forced override for the number of laps in a race |
+| `set DurationOverride 0.0` | Sets a forced override of the duration of a run or session (in seconds) for timed modes |
+| `set StartAtRestart 0` | Determines whether the player returns to the starting grid behind the closed starting gates with a full countdown upon a restart |
+| `set StuntsEnabled 0` | Disables the ability to perform stunts |
+| `set MouseLeanMethod 1` | Disables mouse control of the character |
+| `set MinStick 0.5` | Sets the minimum threshold for analog joystick movement (50% of full travel) to register discrete/directional control events |
+| `set StepUpBarIncrement 0.69` | Sets the fill rate / increment step for the progress bar when completing tests in MotoSkills training mode (specifically, the Step-Up exercise) |
+| `set StepUpBarInitHeight 40.0` | Sets the initial height (40.0 pixels or UI grid units) of the progress bar when a Step-Up challenge begins in MotoSkills training mode |
+| `set resetslopetolerance 0.8` | Sets the maximum surface tilt angle at which the game allows respawning |
+| `set TerrainZoneTimeTheshold 0.5` | Sets the threshold time (0.5 seconds / 500 ms) that a vehicle must remain on a new type of terrain before the game switches the active surface zone |
+</details>
+
 ## Building from Source
 
 ### Prerequisites
