@@ -1,2 +1,2 @@
-# reflexdebugoverlay
-An overlay for debugging the game MX vs ATV Reflex.
+# Reflex Debug Overlay
+The first overlay for MX vs ATV Reflex in many years—since 2009—that allows you to debug Lua scripts responsible for UI logic, use the developer console, access Wireframe mode, and freely control the in-game camera.
