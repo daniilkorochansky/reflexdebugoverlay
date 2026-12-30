@@ -27,7 +27,7 @@ For the first time since the game’s release in 2009, it restores access to int
 <details>
 <summary><b>Core</b></summary>
 
-| Command / ConVar | Description |
+| Command| Description |
 | :--- | :--- |
 | `devui <parameter> <value>` | Configures the developer's user interface (Parameters: screensize, alpha) |
 | `bind <key> “<command>”` | Command for binding console commands and variable toggles to keyboard keys or gamepad buttons |
