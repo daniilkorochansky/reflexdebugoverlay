@@ -13,6 +13,16 @@ For the first time since the game’s release in 2009, it restores access to int
 2. Copy `dinput8.dll` into your **MX vs. ATV Reflex** root directory (where `MXReflex.exe` is located).
 3. Launch the game.
 
+## Controls & Hotkeys
+
+| Key | Action |
+| :--- | :--- |
+| `F10` | Toggle Debug Overlay |
+| `F7` | Toggle Freecam (in First Person Camera) |
+| `IJKL` + `Mouse` | Move & Look around (in Freecam) |
+| `UO` | Down / Up (in Freecam) |
+| `Shift` / `Alt` | Speed up / Slow down camera movement |
+
 ## Building from Source
 
 ### Prerequisites
@@ -34,3 +44,6 @@ For the first time since the game’s release in 2009, it restores access to int
    .\build.ps1
    ```
    The compiled `dinput8.dll` will be generated in the output folder.
+
+## Third-Party Libraries
+* [Dear ImGui](https://github.com/ocornut/imgui) — Bloat-free Graphical User Interface for C++
