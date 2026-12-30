@@ -4,4 +4,10 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 # Reflex Debug Overlay
-The first overlay for MX vs ATV Reflex in many years—since 2009—that allows you to debug Lua scripts responsible for UI logic, use the developer console, access Wireframe mode, and freely control the in-game camera.
+A standalone game overlay for debugging and modifying **MX vs. ATV Reflex**, implemented as the `dinput8.dll` proxy library, which installs without any additional configuration. For the first time since the game’s release in 2009, it restores access to internal developer tools, including Lua interface debug output, a developer console with 95 convars and commands, rendering of textured wireframe models, and a fully functional Freecam.
+
+## Installation
+
+1. Download the latest `dinput8.dll` from the [Releases](https://github.com/daniilkorochansky/reflexdebugoverlay/releases) page.
+2. Copy `dinput8.dll` into your **MX vs. ATV Reflex** root directory (where `MXReflex.exe` is located).
+3. Launch the game.
