@@ -20,7 +20,7 @@ For the first time since the game’s release in 2009, it restores access to int
 | `F10` | Toggle Debug Overlay |
 | `F7` | Toggle Freecam (in First Person Camera) |
 | `IJKL` + `Mouse` | Move & Look around (in Freecam) |
-| `UO` | Down / Up (in Freecam) |
+| `U` / `O` | Down / Up (in Freecam) |
 | `Shift` / `Alt` | Speed up / Slow down camera movement |
 
 ## Console Commands
